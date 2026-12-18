@@ -11,3 +11,4 @@ Keep `index.html` and the `assets` folder together. Open `index.html` in a brows
 5. Open the published Pages URL after deployment completes.
 
 The AI Image Editing Studio screenshots are stored in `assets/` and referenced using relative paths. Preserve this folder structure when hosting.
+Portfolio deployment update.
